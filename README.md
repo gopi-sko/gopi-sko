@@ -32,7 +32,7 @@ An IT professional specializing in Cloud architecture, DevOps automation, and se
 
 ## 🎓 Technical Certifications:
 
-<a href="https://www.credly.com/users/ctgopinaath/badges/">
+<a href="[https://www.credly.com/users/ctgopinaath/badges/](https://www.credly.com/users/ctgopinaath/badges/credly)">
     <img align="left" alt="Credly" width="66px" src="https://info.credly.com/hs-fs/hubfs/Credly_Logo_Orange_10-Inch.png?width=3000&name=Credly_Logo_Orange_10-Inch.png" />
 </a>
 
